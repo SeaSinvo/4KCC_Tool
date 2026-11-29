@@ -1,5 +1,5 @@
 /*!
- * 4KCC Engine 0.1.1
+ * 4KCC Engine 0.1.2
  * 作者b站SeaSinvo，使用AI工具制作
  * JS分离当前属于测试阶段，任何疑问可以在本体中提交
  * 需要加载JSZip使用
@@ -1915,7 +1915,7 @@
 
 
   var api = {
-    version: '0.1.1',
+    version: '0.1.2',
 
     InputChart: function (file) {
       return new Promise(function (resolve) {
@@ -2104,7 +2104,7 @@
         }
         if (state.detailed[m.id]) {
           var d = state.detailed[m.id];
-          ['title', 'level', 'composer', 'charter', 'illustrator', 'keynum'].forEach(function (k) {
+          ['title', 'level', 'composer', 'charter', 'illustrator'].forEach(function (k) {
             if (chart[k] !== undefined) d[k] = chart[k];
           });
         }
