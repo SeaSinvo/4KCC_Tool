@@ -46,6 +46,8 @@ await __4kccEngine.PutoutChart();
 
 * `filename`：谱面名称
 
+* 当多谱面文件转换为pez后会将所有pez打包到zip中
+
 每个方法返回的结果对象里，
 
 
