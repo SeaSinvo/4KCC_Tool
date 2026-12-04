@@ -1,5 +1,5 @@
 # 4KCC
-4KCC是一个可以将各大4K音游平台[Phira,Malody,OSU!]的谱面进行转换的html工具 [SeaSinvo](https://space.bilibili.com/3546837967440731)
+4KCC是一个可以将各大4K音游平台[Phira,Malody,OSU!]的谱面进行转换的html工具 作者：b站[SeaSinvo](https://space.bilibili.com/3546837967440731)
 
 想要接入我们的功能? 请阅读[HowToUseThisJS.md](/HowToUseThisJS.md)
 
