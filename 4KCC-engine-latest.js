@@ -27,7 +27,7 @@
   var PLACEHOLDER_NAME = '_placeholder.png';
   var AUDIO_EXT = /\.(mp3|ogg|wav)$/i;
   var IMAGE_EXT = /\.(jpg|jpeg|png)$/i;
-  var HIT_URL = 'https://abacus.jasoncameron.dev/hit/seasinvo-github-io/debug';
+  var HIT_URL = 'https://abacus.jasoncameron.dev/hit/seasinvo-github-io/chart-convert-time';
   var GET_URL = 'https://abacus.jasoncameron.dev/get/seasinvo-github-io/chart-convert-time';
   var PLACEHOLDER_BASE64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==';
   var TOOL_TEXT = '本谱面使用4KCC转换\n本工具使用AI工具编写\n作者:b站SeaSinvo\n严禁进行低创创作';
